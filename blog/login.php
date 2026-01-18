@@ -42,6 +42,8 @@ if (isset($_POST['submit'])) {
     }
   } else {
     $message = "Email and Password does not match";
+    $messageType = "danger";
+    $isValid = false;
   }
 }
 // Close DB connection
